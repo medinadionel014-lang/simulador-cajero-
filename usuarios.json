@@ -1,0 +1,4 @@
+[
+  { "nombre": "Juan", "password": "juan", "saldo": 100000 },
+  { "nombre": "Carlos", "password": "carlos", "saldo": 0 }
+]

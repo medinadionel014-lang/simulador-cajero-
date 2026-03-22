@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel - Cajero</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 id="bienvenida"></h1>
+
+  <p>Saldo actual: <span id="saldo"></span></p>
+
+  <input 
+    type="number" 
+    id="monto" 
+    placeholder="Ingrese monto"
+    min="1"
+  >
+
+  <button id="btnDepositar">Depositar</button>
+  <button id="btnRetirar">Retirar</button>
+  <button id="btnLogout">Cerrar sesión</button>
+
+  <p id="mensajeOperacion"></p>
+
+  <!-- 🔥 HISTORIAL DINÁMICO -->
+  <h3>Historial de movimientos</h3>
+  <ul id="historial"></ul>
+
+</div>
+
+<!-- 🔥 Librería -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/panel.js"></script>
+
+</body>
+</html>
